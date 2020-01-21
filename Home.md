@@ -1,1 +1,1 @@
-Welcome to the elasticachex wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the elasticachex wiki!
